@@ -1,4 +1,4 @@
-# Rasiq Faraz Dambal
+# RASIQ FARAZ DAMBAL
 
 Computer Science undergraduate passionate about Software Development, Computer Vision, and Machine Learning. Experienced in building full-stack web applications and AI-based systems using Python, Flask, and modern web technologies. Strong foundation in Data Structures, Algorithms, and problem solving, with hands-on experience developing real-world projects.
 
